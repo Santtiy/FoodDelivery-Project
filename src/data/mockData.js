@@ -1,0 +1,58 @@
+export const categories = [
+  { id: '1', name: 'Burgers', icon: '🍔' },
+  { id: '2', name: 'Pizza', icon: '🍕' },
+  { id: '3', name: 'Healthy', icon: '🥗' },
+  { id: '4', name: 'Drinks', icon: '🥤' },
+  { id: '5', name: 'Desserts', icon: '🍰' },
+];
+
+export const popularFoods = [
+  {
+    id: 'f1',
+    name: 'Classic Cheeseburger',
+    description: 'Juicy beef patty with melted cheese, lettuce, tomato, and our special sauce.',
+    price: 12.99,
+    rating: 4.8,
+    reviews: 320,
+    deliveryTime: '20-30 min',
+    calories: 650,
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600&auto=format&fit=crop',
+    categoryId: '1',
+  },
+  {
+    id: 'f2',
+    name: 'Pepperoni Pizza',
+    description: 'Fresh baked pizza with crispy pepperoni and stretchy mozzarella cheese.',
+    price: 18.50,
+    rating: 4.6,
+    reviews: 215,
+    deliveryTime: '30-45 min',
+    calories: 820,
+    image: 'https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=600&auto=format&fit=crop',
+    categoryId: '2',
+  },
+  {
+    id: 'f3',
+    name: 'Avocado Salad',
+    description: 'Fresh mixed greens, sliced avocado, cherry tomatoes, and vinaigrette.',
+    price: 9.99,
+    rating: 4.9,
+    reviews: 150,
+    deliveryTime: '15-25 min',
+    calories: 320,
+    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=600&auto=format&fit=crop',
+    categoryId: '3',
+  },
+  {
+    id: 'f4',
+    name: 'Double Bacon Burger',
+    description: 'Two beef patties, crispy bacon, cheddar cheese, and BBQ sauce.',
+    price: 15.99,
+    rating: 4.7,
+    reviews: 410,
+    deliveryTime: '25-35 min',
+    calories: 850,
+    image: 'https://images.unsplash.com/photo-1594212691516-4361e6dda8aa?q=80&w=600&auto=format&fit=crop',
+    categoryId: '1',
+  }
+];
